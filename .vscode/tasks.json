@@ -1,0 +1,56 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Clerk upgrade CLI",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"--yes",
+				"@clerk/upgrade"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build workspace",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Install Framer Motion",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"install",
+				"framer-motion"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Build KiraVault admin dashboard",
+			"type": "shell",
+			"command": "npm",
+			"args": [
+				"run",
+				"build"
+			],
+			"isBackground": false
+		},
+		{
+			"label": "Check Next build options",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"next",
+				"build",
+				"--help"
+			],
+			"isBackground": false
+		}
+	]
+}
